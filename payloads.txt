@@ -1,0 +1,50 @@
+/events/
+
+{
+    "event": {
+        "name": "name",
+        "description": "2027-01-01 14:30",
+        "starts_at": "2027-01-02 14:30",
+        "ends_at": "2027-01-02 14:30",
+        "sales_end_at": "2027-01-02 13:30",
+        "capacity": 2000,
+    "user_id":  1,
+    "venue_id" :1
+    }
+}
+
+/reservations/	
+
+{
+    "payment_info": {
+        "card": "1234567891233456",
+        "expiration_month": "8",
+        "expiration_year": "2030",
+        "cvv": "123"
+    }
+}
+
+/reservations/<int:id>/pay/	
+
+{
+    "payment_info": {
+        "card": "1234567891233456",
+        "expiration_month": "8",
+        "expiration_year": "2030",
+        "cvv": "123"
+    }
+}
+
+
+/token/	
+{"username": "admin@booking-system.com", "password": "admin"}
+/users/
+
+{
+    "user": {
+        "name": "attendee user",
+        "email": "attendee3@booking.com",
+        "password": "attendee",
+        "role": 0
+        }
+}
