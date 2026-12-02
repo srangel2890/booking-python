@@ -45,6 +45,7 @@ class ReservationManager(models.Manager):
   
   def pay(self, params, reservation, ):
     from datetime import datetime
+    from django.utils import timezone
     
     valid_card_length = [13, 14, 15, 16, 19]
     card_length = len(params['card'])
@@ -63,6 +64,7 @@ class ReservationManager(models.Manager):
       raise  ValidationError('CVV does not have an accepted lenght')
     
     reservation.status = self.model.ReservationStatus.PAID
+    reservation.updated_at = timezone.now()
     reservation.save()
     return True
 
